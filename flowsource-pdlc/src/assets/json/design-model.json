@@ -1,0 +1,57 @@
+{
+  "botname": "",
+  "botTag": {
+    "status": "New",
+    "tooltipText": "Integrated streaming capabilities, session maintenance and memory management for efficiency."
+  },
+  "initialDisabled": false,
+  "showUploadFile": null,
+  "attachmentOption": {
+    "accept": "image/png, image/jpg, image/jpeg, image/gif, image/webp",
+    "minFiles": 1,
+    "maxFiles": 5,
+    "fileSize": 1
+  },
+  "citationType": "default",
+  "botMessage": null,
+  "faqTitle": null,
+  "initialQuestions": [
+    "[KnowledgeArticleAssistant] Can you provide the KB article on how to apply for a consumer banking product such as a savings account or credit card?",
+    "[DeploymentChecklistAssistant] Could you provide the post-deployment CI/CD checklist for version 1.0 including pre-deployment, deployment, and post-deployment steps?",
+    "[RegulatoryComplianceAssistant] What are the key GDPR compliance requirements and actions required for our project?",
+    "[ProjectRoadmapAssistant] Summarize the Q1 2025 product roadmap milestones in tabular format.",
+    "[StakeholdersContactAssistant] Who are the key stakeholders in a software project and what are their roles and responsibilities?",
+    "[RegulatoryComplianceAssistant] What are the SOC 2 security, availability, and confidentiality checklist items I need to verify?",
+    "[UserStoryCreator] Create an epic with user story for implementing multi-factor authentication as part of the authentication revamp milestone. User story must have title, description and acceptance criteria.",
+    "[UserStoryQualityCheck] Please perform a quality check on this user story: As a bank customer, I want to log in using multi-factor authentication so that my account is more secure. Acceptance criteria: Given I have MFA enabled, when I enter my credentials, then I should receive a one-time passcode on my registered device.",
+    "[TestCaseCreator] Please create test cases for this user story: As a bank customer, I want to log in using multi-factor authentication so that my account is more secure. Cover positive, negative, and edge case scenarios.",
+    "[TestScriptGenerator] Please create a Java Selenium test script for an MFA login flow that verifies OTP entry and successful authentication.",
+    "[GeneralAssistant] We are working on the performance improvement milestone targeting API response time under 300ms with CDN caching. Can you help design a scalable architecture for these enhancements?",
+    "[GeneralAssistant] Perform a quality check on this architecture: a CDN layer caches static assets, an API gateway routes requests to microservices, and a Redis cache reduces database load to achieve sub-300ms response times. Identify any security or scalability concerns.",
+    "[GeneralAssistant] Could you assist me in creating UML sequence diagrams for the password-less login flow using WebAuthn?",
+    "[GeneralAssistant] Based on the service catalog integration feature in the team productivity milestone, can you generate Java Spring Boot code snippets for the integration layer?",
+    "[KnowledgeArticleAssistant] What are the troubleshooting steps for common issues encountered during a consumer banking product application such as form submission errors or document upload problems?",
+    "[StakeholdersContactAssistant] How should I manage high-power high-interest stakeholders like the Executive Sponsor and Product Owner during the project lifecycle?",
+    "[GeneralAssistant] Draft API documentation for the new authentication endpoints introduced in the authentication revamp milestone.",
+    "[StakeholdersContactAssistant] What communication strategies should be used for different stakeholder categories based on their power and interest levels?",
+    "[DeploymentChecklistAssistant] Validate logs in CloudWatch and confirm API health checks — what should I look for post-deployment?",
+    "[StakeholdersContactAssistant] Provide a RACI matrix template for the key activities in a software delivery project.",
+    "[JiraAgent] Search for all open high-priority Jira issues in the current sprint.",
+    "[JiraAgent] Create a Jira story for implementing the WebAuthn password-less login feature with title, description, and acceptance criteria.",
+    "[JiraAgent] What are all the Jira issues assigned to me that are currently in progress?",
+    "[JiraAgent] Show me all Jira bugs in the current sprint that are blocking the release.",
+    "[JiraAgent] Fetch all open tickets in the MyWallet-Release1 project in Jira.",
+    "[GitHubAgent] List all open pull requests in the repository.",
+    "[GitHubAgent] Create a GitHub issue for the CDN caching performance improvement task.",
+    "[GitHubAgent] Get the contents of the README file from the main branch of the repository.",
+    "[GitHubAgent] List all branches available in the repository."
+  ],
+  "botAPI": {
+    "isSession": false,
+    "isStreaming": false,
+    "containsSource": false
+  },
+  "helpContent": "Cognizant Flowsource Agent is an invaluable tool designed to enhance your product development lifecycle process. With its knowledge base covering consumer banking products, deployment checklists, compliance guidelines (GDPR, SOC 2), product roadmaps, and stakeholder management, this agent can generate user stories, test cases, and test scripts, assist with architecture reviews, code generation, and API documentation, and answer queries from your organisation's knowledge base.",
+  "description": "Enhance your productivity through automated user story generation, test case creation, code generation and validation, documentation support, architecture review, compliance guidance, knowledge article assistance and much more, improving efficiency and quality throughout the development lifecycle.",
+  "warningContent": ""
+}
